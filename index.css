@@ -1,0 +1,14 @@
+.quiz__form {
+  width: 500px;
+  height: 500px;
+}
+
+.quizz__answer {
+  font-size: 20px;
+  font-weight: 500px;
+}
+.quizz__button {
+  background-color: pink;
+  width: 100%;
+  height: 30%;
+}
